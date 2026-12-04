@@ -30,7 +30,6 @@ disponivel: Projetos colaborativos e novos desafios
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=gabriellcs7&label=VISITAS&color=6E40C9&style=for-the-badge&labelColor=0D1117" alt="Visitas ao perfil" />
 <a href="https://github.com/gabriellcs7?tab=followers"><img src="https://img.shields.io/github/followers/gabriellcs7?label=SEGUIDORES&style=for-the-badge&color=00AEEF&labelColor=0D1117" alt="Seguidores" /></a>
 <img src="https://img.shields.io/badge/JO%C3%83O%20PESSOA-PB-00D9FF?style=for-the-badge&labelColor=0D1117" alt="João Pessoa, Paraíba" />
 <img src="https://img.shields.io/badge/STATUS-ABERTO%20A%20PROJETOS-6E40C9?style=for-the-badge&labelColor=0D1117" alt="Aberto a projetos" />
