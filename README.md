@@ -9,7 +9,7 @@ Sou estudante de **Ciência da Computação** e desenvolvedor **Full Stack**. Go
 
 ```yaml
 nome:       Gabriel Costa
-curso:      Ciência da Computação (P2)
+curso:      Ciência da Computação (P3)
 foco:       Desenvolvimento Full Stack
 explorando: [Web, Automação, IA Local]
 local:      João Pessoa, PB — Brasil
